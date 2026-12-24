@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
+import { Logo } from "@/components/brand/Logo";
 import { CloseIcon, MenuIcon } from "@/components/icons";
 import { buttonClasses } from "@/components/ui/Button";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
@@ -54,9 +55,10 @@ export function Header() {
       <Container className="flex h-16 items-center justify-between gap-4">
         <Link
           href={`/${locale}/`}
-          className="text-[0.95rem] font-semibold tracking-tight"
+          className="group flex items-center gap-2.5 text-[0.95rem] font-semibold tracking-tight"
           onClick={closeMenu}
         >
+          <Logo className="h-7 transition-transform duration-300 group-hover:scale-105" />
           {dictionary.hero.name}
         </Link>
 
