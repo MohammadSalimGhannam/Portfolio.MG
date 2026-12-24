@@ -80,7 +80,7 @@ a page for the language is generated automatically.
 `src/config/navigation.ts`.
 
 **Logo** — the MGh monogram lives in `src/components/brand/` (`<Logo />` follows the
-theme colours). The tab icon is `src/app/icon.svg` (adapts to light/dark browsers), with
+theme colours). The tab icon is `src/app/icon.svg`, a bolder cut of the logo that stays readable at 16px and adapts to light/dark browsers, with
 `favicon.ico` and `apple-icon.png` as fallbacks. Ready-made files for other uses (CV,
 LinkedIn, GitHub) are in `public/brand/`: `logo.svg`/`.png` for light backgrounds,
 `logo-on-dark.svg`/`.png` for dark ones, and `logo-mono.svg` in a single colour.
