@@ -55,7 +55,7 @@ export function Header() {
       <Container className="flex h-16 items-center justify-between gap-4">
         <Link
           href={`/${locale}/`}
-          className="group flex items-center gap-2.5 text-[0.95rem] font-semibold tracking-tight"
+          className="group flex items-center gap-2 text-sm font-semibold tracking-tight whitespace-nowrap sm:gap-2.5 sm:text-[0.95rem]"
           onClick={closeMenu}
         >
           <Logo className="h-7 transition-transform duration-300 group-hover:scale-105" />
