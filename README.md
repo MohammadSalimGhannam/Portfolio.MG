@@ -32,6 +32,7 @@ src/
 │   └── [locale]/              # one static page per language
 ├── assets/images/             # images imported by components
 ├── components/
+│   ├── brand/                 # the MGh logo
 │   ├── icons/                 # inline SVG icons
 │   ├── layout/                # Header, Footer, Container, Section
 │   ├── motion/                # reusable animation wrappers
@@ -77,6 +78,12 @@ a page for the language is generated automatically.
 **Add a section** — create it in `src/sections/<name>/`, render it in
 `src/app/[locale]/page.tsx`, add its texts to every dictionary and (optionally) a link in
 `src/config/navigation.ts`.
+
+**Logo** — the MGh monogram lives in `src/components/brand/` (`<Logo />` follows the
+theme colours). The tab icon is `src/app/icon.svg`, a bolder cut of the logo that stays readable at 16px and adapts to light/dark browsers, with
+`favicon.ico` and `apple-icon.png` as fallbacks. Ready-made files for other uses (CV,
+LinkedIn, GitHub) are in `public/brand/`: `logo.svg`/`.png` for light backgrounds,
+`logo-on-dark.svg`/`.png` for dark ones, and `logo-mono.svg` in a single colour.
 
 **Links and contact details** — `src/config/site.ts`.
 

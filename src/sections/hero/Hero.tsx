@@ -6,7 +6,7 @@ import { Stagger, StaggerItem } from "@/components/motion/Stagger";
 import { ButtonLink } from "@/components/ui/Button";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 import type { Dictionary } from "@/i18n/types";
-import profile from "@/assets/images/profile.jpg";
+import profile from "@/assets/images/profile.webp";
 
 export function Hero({ dictionary }: { dictionary: Dictionary }) {
   const t = dictionary.hero;
